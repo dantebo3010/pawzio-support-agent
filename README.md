@@ -4,7 +4,7 @@ AI customer-support agent for PawzioShop and e-commerce stores, built with Pytho
 
 ## Overview
 
-Pawzio Support Agent is a starter project for automating common e-commerce customer-support questions. It is being developed in the context of [PawzioShop](https://www.pawzioshop.com), a live online store, with the goal of helping shoppers get fast answers about shipping, returns, payments, and order tracking — and handing off to a human when the agent is not confident.
+Pawzio Support Agent is a starter project for automating common e-commerce customer-support questions. It is being developed in the context of [PawzioShop](https://www.pawzioshop.com), my own live online store, with the goal of helping shoppers get fast answers about shipping, returns, payments, and order tracking — and handing off to a human when the agent is not confident.
 
 ## Current status
 
@@ -50,7 +50,7 @@ Type `exit` to quit.
 
 ## Author
 
-Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder & Automation Specialist for E-commerce.
+Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder & Automation Specialist.
 
 - Website: [pawzioshop.com](https://www.pawzioshop.com)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
