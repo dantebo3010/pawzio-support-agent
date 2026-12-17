@@ -55,3 +55,15 @@ Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder 
 - Website: [pawzioshop.com](https://www.pawzioshop.com)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
 - LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+
+
+## Input / Process / Output
+
+- **Input:** A customer question.
+- **Process:** Keyword matching for topics such as shipping, returns, and contact.
+- **Output:** A policy answer, or a handoff to human support when no topic matches.
+
+## Limitations
+
+- Rule-based and English only.
+- No order lookup — it cannot check a specific order's status.
