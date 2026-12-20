@@ -105,6 +105,7 @@ def _normalize(text):
 
 
 def answer_question(question):
+    """Return the best canned answer for a customer question."""
     normalized = _normalize(question)
     for topic, keywords in KEYWORDS.items():
         if any(keyword in normalized for keyword in keywords):
@@ -112,6 +113,15 @@ def answer_question(question):
     return FALLBACK
 
 
+def main():
+    print("Pawzio Support Agent - type 'exit' to quit.")
+    while True:
+        question = input("Customer: ").strip()
+        if question.lower() in {"exit", "quit", "sair"}:
+            print("Support: Thank you for contacting PawzioShop!")
+            break
+        print("Support:", answer_question(question))
+
+
 if __name__ == "__main__":
-    print(answer_question("How much is shipping?"))
-    print(answer_question("Posso pagar com cartão?"))
+    main()
